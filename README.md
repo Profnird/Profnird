@@ -1,4 +1,4 @@
-# Akwaaba ! I am Nird
+# Im Back!! ! I am Nird
 ### C.E.O @ nirdteq | Co-founder @ xleidy.com
 ```
 Software Engineer, 
