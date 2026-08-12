@@ -68,7 +68,7 @@ vlog/blog ### started => nird.io
 
 ![Github stats](https://github-readme-stats.vercel.app/api?username=Profnird)
 
-## 🤖 Known Languages 
+## 🤖 Known Languages & Frameworks
 
 <div>
 <table>
@@ -139,12 +139,12 @@ vlog/blog ### started => nird.io
       </a>
       <br>Rust
     </td>
-    <td align="center" width="96">
+    <!-- <td align="center" width="96">
       <a href="#">
         <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/rust-original.svg" width="48" height="48" alt="C#" />
       </a>
       <br>Rust
-    </td>
+    </td> -->
   </tr>
   </table>                                                                                                                                      
   </div>    
