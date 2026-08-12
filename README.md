@@ -87,6 +87,12 @@ vlog/blog ### started => nird.io
     </td>
     <td align="center" width="96">
       <a href="#">
+        <img src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg" width="48" height="48" alt="Nestjs" />
+      </a>
+      <br>NestJs
+    </td>
+    <td align="center" width="96">
+      <a href="#">
         <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" width="48" height="48" alt="JAVA" />
       </a>
       <br>JAVA
