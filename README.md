@@ -2,9 +2,11 @@
 ### C.E.O @ nirdteq | Co-founder @ xleidy.com
 ```
 Software Engineer, 
-Graphic Designer 
+Graphic Designer / Motion Designer
 UI/UX 
 System Technical Support Asst.
+Digital Marketer 
+Video Editor/Content Creator
 
 ```
 <div>
