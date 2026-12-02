@@ -1,5 +1,5 @@
-# Im Back!! ! I am Nird
-### C.E.O @ nirdteq | Co-founder @ xleidy.com
+# I am Nird
+##### C.E.O @ nirdteq | Co-founder @ xleidy.com
 ```
 Software Engineer, 
 Graphic Designer / Motion Designer
